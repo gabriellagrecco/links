@@ -183,12 +183,12 @@ h1{font-size:clamp(50px,14vw,64px);line-height:1;margin-top:18px}
   </defs>
 </svg>
 
-<!-- Links: o "Falar comigo" abre a DM do Instagram. Trocar por https://wa.me/55DDDNUMERO quando houver o WhatsApp público. -->
+<!-- Botões de contato: WhatsApp pessoal com mensagem pronta por botão (provisório). Trocar o número quando houver o WhatsApp de trabalho. -->
 <header class="topo">
   <div class="topo-in">
     <div class="topo-l">
       <a class="marca" href="#inicio" aria-label="Gabriella Grecco, início"><img src="logo/nome.svg" alt="gabriella grecco" width="122" height="21"></a>
-      <a class="pilula" href="https://ig.me/m/sougabigrecco">Falar comigo</a>
+      <a class="pilula" href="https://wa.me/5511956959966?text=Oi%2C%20Gabi%21%20Vim%20pelo%20seu%20site%20e%20queria%20conversar.">Falar comigo</a>
     </div>
     <nav class="abas" aria-label="Seções">
       <a href="#inicio" class="ativa">Início</a>
@@ -271,7 +271,7 @@ h1{font-size:clamp(50px,14vw,64px);line-height:1;margin-top:18px}
         <li>Estratégia de aquisição, orgânica e paga</li>
         <li>Plano do que ajustar primeiro, e por quê</li>
       </ul>
-      <a class="botao" href="https://ig.me/m/sougabigrecco">Quero o diagnóstico <svg><use href="#i-dir"/></svg></a>
+      <a class="botao" href="https://wa.me/5511956959966?text=Oi%2C%20Gabi%21%20Vim%20pelo%20seu%20site%20e%20quero%20o%20diagn%C3%B3stico%20do%20caminho%20do%20lead.">Quero o diagnóstico <svg><use href="#i-dir"/></svg></a>
     </article>
 
     <article class="oferta" id="sistemas" data-aba="sistemas">
@@ -290,7 +290,7 @@ h1{font-size:clamp(50px,14vw,64px);line-height:1;margin-top:18px}
         <li>Automações de follow-up, retomada e cobrança</li>
         <li>CRM e integrações entre as ferramentas</li>
       </ul>
-      <a class="botao contorno" href="https://ig.me/m/sougabigrecco">Quero um sistema <svg><use href="#i-dir"/></svg></a>
+      <a class="botao contorno" href="https://wa.me/5511956959966?text=Oi%2C%20Gabi%21%20Vim%20pelo%20seu%20site%20e%20quero%20entender%20como%20seria%20um%20sistema%20com%20IA%20para%20o%20meu%20neg%C3%B3cio.">Quero um sistema <svg><use href="#i-dir"/></svg></a>
     </article>
   </div>
 </section>
@@ -332,7 +332,7 @@ h1{font-size:clamp(50px,14vw,64px);line-height:1;margin-top:18px}
       </div>
       <h3>Produto com o Muse</h3>
       <p>Estou construindo um produto com o Muse, o agente de IA da Meta. Entre na lista para saber primeiro.</p>
-      <a class="botao" href="https://ig.me/m/sougabigrecco">Entrar na lista <svg><use href="#i-seta"/></svg></a>
+      <a class="botao" href="https://wa.me/5511956959966?text=Oi%2C%20Gabi%21%20Vim%20pelo%20seu%20site%20e%20quero%20entrar%20na%20lista%20do%20seu%20pr%C3%B3ximo%20produto.">Entrar na lista <svg><use href="#i-seta"/></svg></a>
     </article>
   </div>
 </section>
@@ -342,7 +342,7 @@ h1{font-size:clamp(50px,14vw,64px);line-height:1;margin-top:18px}
     <p class="rotulo">Fale comigo</p>
     <h2>Vamos destravar o caminho do <em>seu lead?</em></h2>
     <p class="lide">Escolha um caminho acima ou me chame no direct. Quem responde sou eu.</p>
-    <a class="botao" href="https://ig.me/m/sougabigrecco">Chamar a Gabi <svg><use href="#i-dir"/></svg></a>
+    <a class="botao" href="https://wa.me/5511956959966?text=Oi%2C%20Gabi%21%20Vim%20pelo%20seu%20site%20e%20queria%20conversar.">Chamar a Gabi <svg><use href="#i-dir"/></svg></a>
   </div>
 </section>
 </main>
@@ -360,7 +360,7 @@ h1{font-size:clamp(50px,14vw,64px);line-height:1;margin-top:18px}
   <img class="gigante" src="logo/nome.svg" alt="" aria-hidden="true">
 </footer>
 
-<a class="pilula fixo" href="https://ig.me/m/sougabigrecco">Falar com a Gabi <svg width="15" height="15"><use href="#i-dir"/></svg></a>
+<a class="pilula fixo" href="https://wa.me/5511956959966?text=Oi%2C%20Gabi%21%20Vim%20pelo%20seu%20site%20e%20queria%20conversar.">Falar com a Gabi <svg width="15" height="15"><use href="#i-dir"/></svg></a>
 
 <script>
 {
@@ -371,6 +371,9 @@ h1{font-size:clamp(50px,14vw,64px);line-height:1;margin-top:18px}
   const fixo = document.querySelector('.fixo');
   const fim = new IntersectionObserver(([e]) => fixo.classList.toggle('some', e.isIntersecting));
   fim.observe(document.getElementById('contato'));
+  // Origem do lead: o link da bio do Instagram leva ?utm_source=instagram; sem parâmetro, a mensagem diz "site".
+  const origem = {instagram: 'Instagram', linkedin: 'LinkedIn'}[(new URLSearchParams(location.search).get('utm_source') || '').toLowerCase()];
+  if (origem) document.querySelectorAll('a[href*="wa.me"]').forEach(a => a.href = a.href.replace('pelo%20seu%20site', 'pelo%20seu%20' + origem));
 }
 </script>
 </body>
