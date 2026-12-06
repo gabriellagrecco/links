@@ -163,8 +163,12 @@ h1{font-size:clamp(50px,14vw,64px);line-height:1;margin-top:18px}
 .fixo:hover{transform:translateX(-50%) translateY(-1px)}
 .fixo.some{opacity:0;pointer-events:none;transform:translateX(-50%) translateY(20px)}
 .fixo{transition:opacity .25s,transform .25s var(--ease)}
-@media (min-width:600px){.band{padding:72px 0}.oferta,.prod{padding:30px 28px}.vitrine{margin-inline:-28px}}
+@media (min-width:600px){.band{padding:72px 0}.oferta,.prod{padding:30px 28px}.vitrine{margin-inline:-28px}.modulos{margin-inline:-28px;padding-inline:28px}}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}html{scroll-behavior:auto}}
+.modulos{display:flex;gap:10px;margin:18px -20px 0;padding:0 20px 6px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
+.modulos::-webkit-scrollbar{display:none}
+.modulos img{flex:0 0 132px;width:132px;aspect-ratio:2/3;border-radius:14px;border:1px solid rgba(241,233,223,.12);scroll-snap-align:start;object-fit:cover}
+.modulos-nota{font-size:12.5px;color:var(--txt-2);margin-top:8px}
 </style>
 </head>
 <body>
@@ -222,9 +226,9 @@ h1{font-size:clamp(50px,14vw,64px);line-height:1;margin-top:18px}
         <span><strong>Regma <em class="selo" style="font-style:normal">SaaS para agências</em></strong><span class="d">Estratégia, calendário, aprovação e CRM no mesmo lugar.</span></span>
         <span class="seta"><svg><use href="#i-seta"/></svg></span>
       </a>
-      <a class="lk" href="#muse">
+      <a class="lk" href="/muse-testado">
         <span class="tile"><svg><use href="#i-brilho"/></svg></span>
-        <span><strong>Produto com o Muse <em class="selo" style="font-style:normal">Em breve</em></strong><span class="d">Entre na lista para saber primeiro.</span></span>
+        <span><strong>Muse Testado <em class="selo" style="font-style:normal">Novo</em></strong><span class="d">O Muse da Meta no Instagram do negócio, testado no app brasileiro.</span></span>
         <span class="seta"><svg><use href="#i-seta"/></svg></span>
       </a>
       <a class="lk" href="https://gabriellagrecco.github.io/portfolio/">
@@ -325,14 +329,16 @@ h1{font-size:clamp(50px,14vw,64px);line-height:1;margin-top:18px}
       <a class="botao" href="https://instagram.com/regmaapp">Conhecer o Regma <svg><use href="#i-seta"/></svg></a>
     </article>
 
-    <article class="prod breve" id="muse">
+    <article class="prod" id="muse">
       <div class="prod-topo">
         <span class="tile"><svg><use href="#i-brilho"/></svg></span>
-        <span class="selo">Em breve</span>
+        <span class="selo">Novo</span>
       </div>
-      <h3>Produto com o Muse</h3>
-      <p>Estou construindo um produto com o Muse, o agente de IA da Meta. Entre na lista para saber primeiro.</p>
-      <a class="botao" href="https://wa.me/5511956959966?text=Oi%2C%20Gabi%21%20Vim%20pelo%20seu%20site%20e%20quero%20entrar%20na%20lista%20do%20seu%20pr%C3%B3ximo%20produto.">Entrar na lista <svg><use href="#i-seta"/></svg></a>
+      <h3>Muse Testado: Instagram do Negócio</h3>
+      <p>Guia em vídeo, gravado no app brasileiro: o que o Muse faz de verdade com comentários, DMs e pauta, e como deixar o controle na sua mão.</p>
+      <div class="modulos" aria-label="Prévia da área de membros"><img src="img/muse/modulo-0.jpg" alt="Módulo 0: Primeiro dia sem susto" loading="lazy" width="132" height="198"><img src="img/muse/modulo-1.jpg" alt="Módulo 1: Conectar o Instagram" loading="lazy" width="132" height="198"><img src="img/muse/modulo-2.jpg" alt="Módulo 2: Raio-X e pauta" loading="lazy" width="132" height="198"><img src="img/muse/modulo-3.jpg" alt="Módulo 3: Comentários e DMs" loading="lazy" width="132" height="198"><img src="img/muse/modulo-4.jpg" alt="Módulo 4: Comentário que vira DM" loading="lazy" width="132" height="198"><img src="img/muse/modulo-5.jpg" alt="Módulo 5: Caminho do lead" loading="lazy" width="132" height="198"><img src="img/muse/modulo-6.jpg" alt="Módulo 6: O que não faz no Brasil" loading="lazy" width="132" height="198"></div>
+      <p class="modulos-nota">Prévia da área de membros: 7 módulos. Arraste para o lado.</p>
+      <a class="botao" href="/muse-testado">Conhecer o guia <svg><use href="#i-seta"/></svg></a>
     </article>
   </div>
 </section>
