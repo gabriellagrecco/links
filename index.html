@@ -163,12 +163,23 @@ h1{font-size:clamp(50px,14vw,64px);line-height:1;margin-top:18px}
 .fixo:hover{transform:translateX(-50%) translateY(-1px)}
 .fixo.some{opacity:0;pointer-events:none;transform:translateX(-50%) translateY(20px)}
 .fixo{transition:opacity .25s,transform .25s var(--ease)}
-@media (min-width:600px){.band{padding:72px 0}.oferta,.prod{padding:30px 28px}.vitrine{margin-inline:-28px}.modulos{margin-inline:-28px;padding-inline:28px}}
+@media (min-width:600px){.band{padding:72px 0}.oferta,.prod{padding:30px 28px}.vitrine{margin-inline:-28px}}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}html{scroll-behavior:auto}}
-.modulos{display:flex;gap:10px;margin:18px -20px 0;padding:0 20px 6px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
-.modulos::-webkit-scrollbar{display:none}
-.modulos img{flex:0 0 132px;width:132px;aspect-ratio:2/3;border-radius:14px;border:1px solid rgba(241,233,223,.12);scroll-snap-align:start;object-fit:cover}
-.modulos-nota{font-size:12.5px;color:var(--txt-2);margin-top:8px}
+#muse .prod-topo{margin-bottom:22px}
+#muse h3{font-size:clamp(30px,8.4vw,36px);line-height:1.04}
+#muse h3 em{color:#C9BBFF}
+#muse .selo{color:#C9BBFF;border-color:rgba(201,187,255,.4)}
+.muse-bola{overflow:hidden;border-radius:50%;background:#D9E6FF;border-color:rgba(201,187,255,.5)}
+.muse-bola img{width:100%;height:100%;object-fit:cover}
+#muse{position:relative;background:linear-gradient(180deg,rgba(201,187,255,.12),rgba(241,233,223,.03));border-color:rgba(201,187,255,.28)}
+.muse-pop{position:relative;width:190px;height:142px;margin:22px auto 0;pointer-events:none}
+.muse-pop i{position:absolute;left:0;bottom:0;width:100%;height:46px;border-radius:50%;background:radial-gradient(ellipse at 50% 90%,#232a45 0,#070d0b 62%);box-shadow:inset 0 12px 14px rgba(0,0,0,.9),0 0 0 1px rgba(201,187,255,.5),0 2px 0 1px rgba(217,230,255,.3),0 0 26px rgba(201,187,255,.22)}
+.muse-pop span{position:absolute;inset:-30px 0 0;overflow:hidden;border-radius:0 0 50% 50%/0 0 23px 23px;filter:drop-shadow(9px -5px 10px rgba(0,0,0,.42))}
+.muse-pop span::after{content:"";position:absolute;left:0;bottom:0;width:100%;height:46px;border-radius:50%;background:linear-gradient(to top,rgba(5,9,8,.82),rgba(5,9,8,0) 66%)}
+.muse-pop img{position:absolute;left:21px;top:36px;width:148px;height:auto;transform-origin:50% 100%;transform:rotate(-4deg);animation:muse-sobe 4.5s ease-in-out infinite alternate}
+@keyframes muse-sobe{from{transform:translateY(7px) rotate(-5deg)}to{transform:translateY(0) rotate(-3deg)}}
+.muse-extra{font-size:13.5px!important;color:#C9BBFF!important}
+@media (min-width:600px){.muse-pop{position:absolute;right:30px;bottom:28px;margin:0;transform:scale(1.12);transform-origin:100% 100%}#muse .muse-extra{padding-right:236px}#muse{padding-bottom:62px}}
 </style>
 </head>
 <body>
@@ -226,9 +237,9 @@ h1{font-size:clamp(50px,14vw,64px);line-height:1;margin-top:18px}
         <span><strong>Regma <em class="selo" style="font-style:normal">SaaS para agências</em></strong><span class="d">Estratégia, calendário, aprovação e CRM no mesmo lugar.</span></span>
         <span class="seta"><svg><use href="#i-seta"/></svg></span>
       </a>
-      <a class="lk" href="/muse-testado">
-        <span class="tile"><svg><use href="#i-brilho"/></svg></span>
-        <span><strong>Muse Testado <em class="selo" style="font-style:normal">Novo</em></strong><span class="d">O Muse da Meta no Instagram do negócio, testado no app brasileiro.</span></span>
+      <a class="lk" href="#muse">
+        <span class="tile muse-bola"><img src="img/muse/musinho-avatar.jpg" alt="" width="48" height="48"></span>
+        <span><strong>Muse na prática <em class="selo" style="font-style:normal">Novo</em></strong><span class="d">O Muse no Instagram do seu negócio, testado antes de você arriscar.</span></span>
         <span class="seta"><svg><use href="#i-seta"/></svg></span>
       </a>
       <a class="lk" href="https://gabriellagrecco.github.io/portfolio/">
@@ -331,14 +342,13 @@ h1{font-size:clamp(50px,14vw,64px);line-height:1;margin-top:18px}
 
     <article class="prod" id="muse">
       <div class="prod-topo">
-        <span class="tile"><svg><use href="#i-brilho"/></svg></span>
-        <span class="selo">Novo</span>
+        <span class="selo">Muse na prática · Novo</span>
       </div>
-      <h3>Muse Testado: Instagram do Negócio</h3>
-      <p>Guia em vídeo, gravado no app brasileiro: o que o Muse faz de verdade com comentários, DMs e pauta, e como deixar o controle na sua mão.</p>
-      <div class="modulos" aria-label="Prévia da área de membros"><img src="img/muse/modulo-0.jpg" alt="Módulo 0: Primeiro dia sem susto" loading="lazy" width="132" height="198"><img src="img/muse/modulo-1.jpg" alt="Módulo 1: Conectar o Instagram" loading="lazy" width="132" height="198"><img src="img/muse/modulo-2.jpg" alt="Módulo 2: Raio-X e pauta" loading="lazy" width="132" height="198"><img src="img/muse/modulo-3.jpg" alt="Módulo 3: Comentários e DMs" loading="lazy" width="132" height="198"><img src="img/muse/modulo-4.jpg" alt="Módulo 4: Comentário que vira DM" loading="lazy" width="132" height="198"><img src="img/muse/modulo-5.jpg" alt="Módulo 5: Caminho do lead" loading="lazy" width="132" height="198"><img src="img/muse/modulo-6.jpg" alt="Módulo 6: O que não faz no Brasil" loading="lazy" width="132" height="198"></div>
-      <p class="modulos-nota">Prévia da área de membros: 7 módulos. Arraste para o lado.</p>
-      <a class="botao" href="/muse-testado">Conhecer o guia <svg><use href="#i-seta"/></svg></a>
+      <h3>O Muse no Instagram do seu negócio, <em>testado antes de você arriscar.</em></h3>
+      <p>O agente da Meta chegou ao Brasil em 03/12. Eu gravei no app brasileiro o que ele faz de verdade com comentários, DMs e pauta, onde ele erra e como deixar o controle na sua mão.</p>
+      <p class="muse-extra">7 vídeos curtos, gravados no app brasileiro. Cerca de 35 minutos.</p>
+      <a class="botao" href="https://gabriellagrecco.com/muse-testado">Conhecer o guia <svg><use href="#i-seta"/></svg></a>
+      <div class="muse-pop"><i></i><span><img src="img/muse/musinho-recorte.png" alt="Musinho de óculos escuros, de boca aberta, saindo de dentro do cartão" width="363" height="440" loading="lazy"></span></div>
     </article>
   </div>
 </section>
